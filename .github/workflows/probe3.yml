@@ -1,0 +1,7 @@
+name: probe3
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: probe
+    steps:
+      - run: echo probe-ok-selfhosted
