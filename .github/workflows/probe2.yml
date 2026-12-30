@@ -1,0 +1,7 @@
+name: probe2
+on: workflow_dispatch
+jobs:
+  p:
+    runs-on: ubuntu-22.04
+    steps:
+      - run: echo probe-ok-22
